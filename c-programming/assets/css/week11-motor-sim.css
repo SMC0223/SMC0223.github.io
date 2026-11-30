@@ -1,0 +1,19 @@
+.week11-motor-sim { width:100%; min-width:0; margin:0 auto; }
+.reveal section:has(.week11-motor-sim) .code-editor { font-size: 22px; line-height: 1.3; }
+.week11-motor-sim .motor-visuals { display:grid; grid-template-columns: 38% 62%; align-items:center; width:100%; }
+.week11-motor-sim svg { display:block; width:100%; max-width:510px; margin:0 auto; }
+.week11-motor-sim svg.motor-illustration { max-width:300px; }
+.week11-motor-sim svg.motor-chart { max-width:510px; }
+.week11-motor-sim .chart-label { font: 14px sans-serif; fill:#455b69; }
+.week11-motor-sim .chart-grid { fill:none; stroke:#dce4e9; stroke-width:1; }
+.week11-motor-sim .chart-axis { fill:none; stroke:#6c7e88; stroke-width:1.2; }
+.week11-motor-sim .chart-current { fill:none; stroke:#2476a8; stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round; }
+.week11-motor-sim .chart-goal { fill:none; stroke:#df812e; stroke-width:2.4; stroke-dasharray:6 4; }
+.week11-motor-sim .chart-point { fill:#2476a8; }
+.week11-motor-sim .motor-label { font: 19px Georgia, serif; fill:#34444f; }
+.week11-motor-sim .motor-caption { font: 17px sans-serif; fill:#455b69; }
+.reveal .week11-motor-sim .motor-values { margin:0; text-align:center; color:#355873; font:18px/1.3 var(--font-code,monospace); overflow-wrap:anywhere; }
+.week11-motor-sim .motor-controls { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:7px; margin-top:4px; }
+.week11-motor-sim .motor-controls .btn { padding:4px 10px; font-size:17px; white-space:nowrap; }
+.week11-motor-sim .motor-status { color:#5b6f7e; font-size:17px; line-height:1.2; }
+.week11-motor-sim[data-state="error"] .motor-status { color:#a43c3c; }

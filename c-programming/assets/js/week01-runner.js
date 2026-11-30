@@ -38,6 +38,8 @@
       output.textContent = "컴파일 중…";
       const executedInput = input.value;
       const executedSource = editor.value;
+      const support = runner.dataset.cSupport;
+      const compiledSource = support ? `${executedSource}\n#line 1 "motor-support.c"\n${support}` : executedSource;
       clearExecution();
       setStatus("Compiler Explorer에 연결 중", "running");
       publish('start', { source: executedSource, input: executedInput });
@@ -49,7 +51,7 @@
           method: "POST",
           headers: { "Content-Type": "application/json", "Accept": "application/json" },
           body: JSON.stringify({
-            source: executedSource,
+            source: compiledSource,
             lang: "c",
             options: {
               userArguments: "-std=c11 -O0 -Wall -Wextra -lm",

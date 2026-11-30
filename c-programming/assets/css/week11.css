@@ -1,0 +1,9 @@
+/* 긴 예제의 코드 전체를 읽을 수 있도록 11주차에서만 적용. */
+.reveal .code-container-compact pre code {
+  font-size: 23px;
+  line-height: 1.18;
+}
+
+.reveal .memory-view-slide .code-container-compact pre code {
+  line-height: 1.1;
+}

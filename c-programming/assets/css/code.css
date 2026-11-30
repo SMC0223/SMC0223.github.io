@@ -25,6 +25,7 @@
 .editor-workspace { display: grid; gap: 14px; grid-template-rows: 1fr auto auto; min-width: 0; }
 .editor-panel { background: #17212b; border-radius: var(--radius-small); color: #b9c4ce; display: grid; font: 19px var(--font-code); place-items: center; }
 .console-grid { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+.console-grid-no-input { grid-template-columns: minmax(0, 1fr); }
 .console-panel { background: var(--bg-secondary); border: 1px solid var(--border-light); border-radius: var(--radius-small); min-height: 90px; padding: 12px 15px; }
 .console-panel strong { display: block; font-size: 14px; margin-bottom: 8px; }
 .console-panel span { color: var(--text-muted); font: 15px var(--font-code); }
